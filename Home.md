@@ -1,3 +1,17 @@
+## Tuning
+
+### Extruder steps
+Mark a specific length of filament then extrude it and measure the remaining non extruded filament.
+The formula is _desired length / measured length * current e-steps = new e-steps_
+
+`M92 E<e-steps>`
+
+### Flow multiplier
+Print a cube without top or bottom faces of a specific thickness (0.5mm) then measure the wall thickness.
+
+The formula is _desired thickness / measured thickness * current e-multiplier = new e-multiplier_
+
+## Scripts
 Slicers customization scripts
 
 ### Start
