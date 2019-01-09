@@ -19,6 +19,14 @@
   * PTU
   * Nylon
   * Infused
+* Printer parts
+  * Extruder
+    * Bowden
+    * Direct drive
+  * Hot end
+  * Nozzle
+  * Heat break
+  * Print bed
 * Slicer
   * Gcode sneak peak
   * Printer settings
@@ -41,3 +49,8 @@
     * Speed
     * Retraction
     * Vase mode
+
+### Links
+
+ * https://all3dp.com/guides/
+ * https://www.thingiverse.com/
