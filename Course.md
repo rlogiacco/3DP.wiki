@@ -20,35 +20,36 @@
   * Nylon
   * Infused
 * Printer parts
-  * Extruder
-    * Bowden
-    * Direct drive
+  * Cartesian & Delta
+  * Direct drive & Bowden extruder
   * Hot end
-  * Nozzle
-  * Heat break
+    * Nozzle
+    * Heat break
   * Print bed
 * Slicer
   * Gcode sneak peak
   * Printer settings
     * Firmware
-    * Bed shape
-    * Print volume
+    * Bed size & print height
     * Nozzle size
   * Filament settings
     * Filament diameter
-    * Nozzle temperature
-    * Bed temperature
+    * Nozzle & bed temperature
   * Print settings
     * Layer
       * Thickness
-      * Perimeters
-      * Surfaces
-    * Infill
-      * Percentage
-      * Pattern
-    * Speed
-    * Retraction
+      * Perimeters & Surfaces
+    * Infill percentage & pattern
+    * Print, wall, infill & travel speed
+    * Retraction distance & speed
     * Vase mode
+* Fusion 360
+  * Sketching
+    * Shapes
+    * Constraints
+  * Modelling
+    * Extrude & Revolve
+    * Fillet & Chamfer
 
 ### Links
 
