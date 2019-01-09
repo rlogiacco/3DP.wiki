@@ -41,6 +41,8 @@
       * Perimeters & Surfaces
     * Infill percentage & pattern
     * Print, wall, infill & travel speed
+    * Skirt, brim & raft
+    * Supports
     * Retraction distance & speed
     * Vase mode
 * Fusion 360
