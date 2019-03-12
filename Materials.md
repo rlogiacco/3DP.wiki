@@ -11,12 +11,12 @@
 # PETG
 |            | Reference         | GEEETech i3  | Ender 3      |
 |-----------:|:-----------------:|:------------:|:------------:|
-| Nozzle     | 220-245 °C        |   |   |
-| Bed        | 50-80 °C          |   |   |
-| Speed      | 50-70 mm/s        |   |   |
-| Retraction | 2-6 mm 40-85 mm/s | none  |   |
-| Flow       | 100%              |   |   |
-| Fan        | 30-60% 2+         | 0%                |   |
+| Nozzle     | 220-250 °C        | 250 °C       |   |
+| Bed        | 50-80 °C          | 60 °C        |   |
+| Speed      | 50-70 mm/s        | 40 mm/s      |   |
+| Retraction | 2-6 mm 40-85 mm/s | none         |   |
+| Flow       | 100%              |              |   |
+| Fan        | 30-60% 2+         | 0%           |   |
 
 # TPU
 |            | Reference         | GEEETech i3  | Ender 3      |
