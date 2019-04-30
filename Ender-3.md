@@ -5,29 +5,29 @@ X:`235` Y:`235` Z:`250`
 
 ## Materials
 
-|                            | PLA          | PETG         |
-|---------------------------:|:------------:|:------------:|
-| Z Offset                   | 0.00 _mm_    | 0.12 _mm_    |
-|**speed _(mm/s)_**                                        |
-| print                      | 60           | 60           |
-| perimeters                 | 30           | 40           |
-| 1st layer                  | 30           | 40           |
-| travel                     | 150          | 180          |
-| infill                     | 90           | 60           |
-| **temperature _(°C)_**                                   |
-| nozzle                     | 190-210      | 240-255      |
-| bed: glass                 | 60/50        | 70/60        |
-| bed: fiberglass/buildtak   | 0/0          | 70/30        |
-| **retraction **                                          |
-| lenght                     | 4 _mm_       | 4 _mm_       |
-| speed                      | 40 _mm/s_    | 60 _mm/s_    |
-| **cooling **                                             |
-| start                      | 0 %          | 0 %          |
-| max (@ layer)              | 100 % (2)    | 100 % (3)    |
-| **supports**                                             |
-| Z distance                 | 0.12 _mm_    | 0.12 _mm_    |
-| X/Y distance               | 0.2 _mm_     | 0.4 _mm_     |
-| Angle                      | 70 °         | 60 °         |
+|                            | PLA          | PETG         | TPU          |
+|---------------------------:|:------------:|:------------:|:------------:|
+| Z Offset                   | 0.00 _mm_    | 0.12 _mm_    |              |
+|**speed _(mm/s)_**                                                       |
+| print                      | 60           | 60           |              |
+| perimeters                 | 30           | 40           |              |
+| 1st layer                  | 30           | 40           |              |
+| travel                     | 150          | 180          |              |
+| infill                     | 90           | 60           |              |
+| **temperature _(°C)_**                                                  |
+| nozzle                     | 190-210      | 240-255      |              |
+| bed: glass                 | 60/50        | 70/60        |              |
+| bed: fiberglass/buildtak   | 0/0          | 70/30        |              |
+| **retraction **                                                         |
+| lenght                     | 4 _mm_       | 4 _mm_       |              |
+| speed                      | 40 _mm/s_    | 60 _mm/s_    |              |
+| **cooling **                                                            |
+| start                      | 0 %          | 0 %          |              |
+| max (@ layer)              | 100 % (2)    | 100 % (3)    |              |
+| **supports**                                                            |
+| Z distance                 | 0.12 _mm_    | 0.12 _mm_    |              |
+| X/Y distance               | 0.2 _mm_     | 0.4 _mm_     |              |
+| Angle                      | 70 °         | 60 °         |              |
 
 ## Quality
 
