@@ -3,6 +3,8 @@ X:`190` Y:`200` Z:`180`
 
 Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 
+Serial baud rate: `250000`
+
 ## Materials
 
 |                            | PLA          | PETG         | TPU          |
