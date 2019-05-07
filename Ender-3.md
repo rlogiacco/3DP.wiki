@@ -1,6 +1,8 @@
 ### Size
 X:`235` Y:`235` Z:`250`
 
+Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
+
 [[ender 3.png|alt=settings]]
 
 ## Materials
@@ -18,10 +20,10 @@ X:`235` Y:`235` Z:`250`
 | nozzle                     | 190-210      | 240-255      |              |
 | bed: glass                 | 60/50        | 70/60        |              |
 | bed: fiberglass/buildtak   | 0/0          | 70/30        |              |
-| **retraction **                                                         |
+| **retraction**                                                          |
 | lenght                     | 4 _mm_       | 4 _mm_       |              |
 | speed                      | 40 _mm/s_    | 60 _mm/s_    |              |
-| **cooling **                                                            |
+| **cooling**                                                             |
 | start                      | 0 %          | 0 %          |              |
 | max (@ layer)              | 100 % (2)    | 100 % (3)    |              |
 | **supports**                                                            |
