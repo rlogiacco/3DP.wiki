@@ -3,8 +3,6 @@ X:`235` Y:`235` Z:`250`
 
 Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 
-[[ender 3.png|alt=settings]]
-
 ## Materials
 
 |                            | PLA          | PETG         | TPU          |
@@ -24,8 +22,8 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | lenght                     | 4 _mm_       | 4 _mm_       | 0 _mm_       |
 | speed                      | 40 _mm/s_    | 60 _mm/s_    | 0 _mm/s_     |
 | **cooling**                                                             |
-| start                      | 0 %          | 0 %          | 0%           |
-| max (@ layer)              | 100 % (2)    | 100 % (3)    | 100% (2)     |
+| start                      | 0 %          | 0 %          | 0 %          |
+| max (@ layer)              | 100 % (2)    | 100 % (3)    | 100 % (2)    |
 | **supports**                                                            |
 | Z distance                 | 0.12 _mm_    | 0.12 _mm_    | 0.16 _mm_    |
 | X/Y distance               | 0.2 _mm_     | 0.4 _mm_     | 0.6 _mm_     |
@@ -39,7 +37,7 @@ Based on PLA, adapt accordingly to other materials.
 |------------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | layer height      | 0.2 _mm_     | 0.16 _mm_    | 0.08 _mm_    | 0.28 _mm_    | 0.32 _mm_    | 0.28 _mm_    |
 | top/bottom layers | 3/2          | 6/4          | 10/6         | 3/2          | 3/2          | 2            |
-| flow              |              |              |              |              |              | 125%         |
+| flow              |              |              |              |              |              | 125 %        |
 | **speed _(mm/s)_**                                                                                          |
 | print             | 60           | 50           | 50           | 60           | 100          | 60           |
 | walls             | 30           | 25           | 25           | 30           | 70           | 60           |
