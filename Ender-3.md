@@ -10,8 +10,8 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | Z Offset                   | 0.00 _mm_    | 0.12 _mm_    | 0.00 _mm_    |
 |**speed _(mm/s)_**                                                       |
 | print                      | 60           | 60           | 40           |
-| perimeters                 | 30           | 40           | 20           |
-| 1st layer                  | 30           | 40           | 20           |
+| perimeters                 | 30           | 30           | 20           |
+| 1st layer                  | 30           | 30           | 20           |
 | travel                     | 150          | 180          | 150          |
 | infill                     | 90           | 60           | 60           |
 | **temperature _(°C)_**                                                  |
@@ -20,12 +20,12 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | bed: fiberglass/buildtak   | 0/0          | 70/30        | 0/0          |
 | **retraction**                                                          |
 | lenght                     | 4 _mm_       | 4 _mm_       | 0 _mm_       |
-| speed                      | 40 _mm/s_    | 60 _mm/s_    | 0 _mm/s_     |
+| speed                      | 40 _mm/s_    | 40 _mm/s_    | 0 _mm/s_     |
 | **cooling**                                                             |
 | start                      | 0 %          | 0 %          | 0 %          |
 | max (@ layer)              | 100 % (2)    | 100 % (3)    | 100 % (2)    |
 | **supports**                                                            |
-| Z distance                 | 0.12 _mm_    | 0.12 _mm_    | 0.16 _mm_    |
+| Z distance                 | 0.12 _mm_    | 0.2 _mm_     | 0.16 _mm_    |
 | X/Y distance               | 0.2 _mm_     | 0.4 _mm_     | 0.6 _mm_     |
 | Angle                      | 70 °         | 60 °         | 60°          |
 
