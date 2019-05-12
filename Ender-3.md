@@ -50,3 +50,8 @@ Based on PLA, adapt accordingly to other materials.
 | travel            | 2500         | 2500         | 2500         | 2500         | 2500         | 2500         |
 | **jerk _(mm/s)_**                                                                                           |
 | print             | 15           | 15           | 15           | 20           | 20           | 20           |
+
+## Advanced
+
+* `M201 X1000 Y1000` (defaults to `X500 Y500 Z100 E5000`)
+* `M204 P800 R500 T1500` (defaults to `P800 R500 T800`)
