@@ -33,11 +33,10 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 
 Based on PLA, adapt accordingly to other materials.
 
-|                   | Standard     | Detailed     | Best         | Fast         | Stupid Fast  | Vase         |
+|                   | Standard     | Detailed     | Best         | Fast         | Stupid Fast  | Vase (*)     |
 |------------------:|:------------:|:------------:|:------------:|:------------:|:------------:|:------------:|
 | layer height      | 0.2 _mm_     | 0.16 _mm_    | 0.08 _mm_    | 0.28 _mm_    | 0.32 _mm_    | 0.28 _mm_    |
 | top/bottom layers | 3/2          | 6/4          | 10/6         | 3/2          | 3/2          | 2            |
-| flow              |              |              |              |              |              | 125 %        |
 | **speed _(mm/s)_**                                                                                          |
 | print             | 60           | 50           | 50           | 60           | 100          | 60           |
 | walls             | 30           | 25           | 25           | 30           | 70           | 60           |
@@ -50,6 +49,8 @@ Based on PLA, adapt accordingly to other materials.
 | travel            | 2500         | 2500         | 2500         | 2500         | 2500         | 2500         |
 | **jerk _(mm/s)_**                                                                                           |
 | print             | 15           | 15           | 15           | 20           | 20           | 20           |
+
+**(*)** Use post processing to set nozzle temperature to `+10 °C` and `200%` flow rate starting from the first _non bottom_ layer.
 
 ## Advanced
 
