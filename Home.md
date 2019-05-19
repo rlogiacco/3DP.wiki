@@ -20,6 +20,7 @@ Slicers customization scripts
 G21 ;metric values
 G28 X Y ;home X and Y axes
 G28 Z ;home Z axis
+M420 S1 ;load bed mesh, if available: replace with G29 if mesh doesn't get stored to EEPROM
 G90 ;absolute positioning
 M82 ;set extruder to absolute mode
 M107 ;start with the fan off
