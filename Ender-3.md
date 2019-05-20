@@ -23,12 +23,13 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | speed (_mm/s_)             | 30           | 25           | 0            |
 | **cooling**                                                             |
 | start                      | 0 %          | 0 %          | 0 %          |
-| max (@ layer)              | 100 % (2)    | 50 % (3)    | 100 % (2)    |
+| max (@ layer)              | 100 % (2)    | 50 % (3)     | 100 % (2)    |
 | **supports**                                                            |
-| Z distance (_mm_)          | 0.12         | 0.2          | 0.16         |
+| Z distance (_mm_)          | 0.12         | 0.2          | 0.16 (*)     |
 | X/Y distance (_mm_)        | 0.2          | 0.4          | 0.6          |
 | Angle                      | 70 °         | 60 °         | 60°          |
 
+**(*)** Enable support interface to improve surface quality.
 ## Quality
 
 Based on PLA, adapt accordingly to other materials.
