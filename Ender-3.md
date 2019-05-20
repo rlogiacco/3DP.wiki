@@ -7,7 +7,7 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 
 |                            | PLA          | PETG         | TPU          |
 |---------------------------:|:------------:|:------------:|:------------:|
-| Z Offset                   | 0.00 _mm_    | 0.12 _mm_    | 0.00 _mm_    |
+| Z Offset (_mm)             | 0.00         | 0.12 / 0.16  | 0.00         |
 |**speed _(mm/s)_**                                                       |
 | print                      | 60           | 60           | 40           |
 | perimeters                 | 30           | 30           | 20           |
@@ -19,14 +19,14 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | bed: glass                 | 60/50        | 70/60        | 60/50        |
 | bed: fiberglass/buildtak   | 0/0          | 70/30        | 0/0          |
 | **retraction**                                                          |
-| lenght                     | 4 _mm_       | 4 _mm_       | 0 _mm_       |
-| speed                      | 40 _mm/s_    | 40 _mm/s_    | 0 _mm/s_     |
+| lenght (_mm_)              | 4            | 3            | 0            |
+| speed (_mm/s_)             | 30           | 25           | 0            |
 | **cooling**                                                             |
 | start                      | 0 %          | 0 %          | 0 %          |
-| max (@ layer)              | 100 % (2)    | 100 % (3)    | 100 % (2)    |
+| max (@ layer)              | 100 % (2)    | 50 % (3)    | 100 % (2)    |
 | **supports**                                                            |
-| Z distance                 | 0.12 _mm_    | 0.2 _mm_     | 0.16 _mm_    |
-| X/Y distance               | 0.2 _mm_     | 0.4 _mm_     | 0.6 _mm_     |
+| Z distance (_mm_)          | 0.12         | 0.2          | 0.16         |
+| X/Y distance (_mm_)        | 0.2          | 0.4          | 0.6          |
 | Angle                      | 70 °         | 60 °         | 60°          |
 
 ## Quality
@@ -50,7 +50,7 @@ Based on PLA, adapt accordingly to other materials.
 | **jerk _(mm/s)_**                                                                                           |
 | print             | 15           | 15           | 15           | 20           | 20           | 20           |
 
-**(*)** Use post processing to set nozzle temperature to `+10 °C` and `200%` flow rate starting from the first _non bottom_ layer.
+**(*)** Use post-processing to set nozzle temperature to `+10 °C` and `200%` flow rate starting from the first _non bottom_ layer.
 
 ## Advanced
 
