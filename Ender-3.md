@@ -19,7 +19,7 @@ Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 | bed: glass                 | 60/50        | 70/60        | 60/50        |
 | bed: fiberglass/buildtak   | 0/0          | 70/30        | 0/0          |
 | **retraction**                                                          |
-| lenght (_mm_)              | 4            | 3            | 0            |
+| lenght (_mm_)              | 4            | 2            | 0            |
 | speed (_mm/s_)             | 30           | 25           | 0            |
 | **cooling**                                                             |
 | start                      | 0 %          | 0 %          | 0 %          |
