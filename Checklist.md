@@ -12,7 +12,7 @@
 
 1. Install any of the replacements
 1. Home printer's head (eq. `G28`)
-1. Locate the nozzle in the middle of the print bed (eq. `G1 X100 Y 100`)
+1. Locate the nozzle in the middle of the print bed (eq. `G1 X100 Y100`)
 1. Run cooling fan at maximum speed (eq. `M106 P0 S255`)
 1. Run PID autotuning (eq. `M303 E0 S200 U`)
 1. Store the new settings in EEPROM (`M500`)
