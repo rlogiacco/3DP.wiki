@@ -3,7 +3,11 @@ X:`235` Y:`235` Z:`250`
 
 Start and stop scripts [here](https://github.com/rlogiacco/3DP/wiki#scripts).
 
-A custom printer definition for Cura 4.0 is available [here](https://github.com/rlogiacco/3DP/blob/master/cura/definitions/creality_ender3_better.def.json): to install it just copy the file into `<home folder>\AppData\Roaming\cura\4.0\definitions` and restart, then create a new printer using the new template `Creality Ender-3 Better`.
+A custom printer definition for Cura 4.0 is available [here](https://github.com/rlogiacco/3DP/blob/master/cura/definitions/creality_ender3_better.def.json): to install it just 
+1. copy the file `creality_ender3_better.def.json` into `<home folder>\AppData\Roaming\cura\4.0\definitions` 
+2. copy the folder `variants` into `<home folder>\AppData\Roaming\cura\4.0` (it should already contains an empty `variants` folder) 
+3. restart Cura
+4. create a new printer using the new template `Creality Ender-3 Better`.
 
 ## Materials
 
