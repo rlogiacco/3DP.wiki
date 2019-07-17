@@ -15,3 +15,5 @@ bin\avrdude -p m2560 -c wiring -P com21 -b 115200 -F -Cetc\avrdude.conf -U eepro
   Adds support for `M600` and `M125`
 * `PARK_HEAD_ON_PAUSE` (Configuration_adv.h)<br/>
   Moves head out of the way when a print is paused
+* `EMERGENCY_PARSER` (Configuration_adv.h)<br/>
+  Enables `M108` command to interrupt long-running processing
