@@ -63,8 +63,8 @@ M300 S1000 P50 ;beep
 | bed: glass                 | 60/50        | 70/60        | 60/50        |
 | bed: fiberglass/buildtak   | 0/0          | 70/30        | 0/0          |
 | **retraction**                                                          |
-| lenght (_mm_)              | 4            | 2            | 0            |
-| speed (_mm/s_)             | 30           | 25           | 0            |
+| lenght (_mm_)              | 4            | 2.5          | 0            |
+| speed (_mm/s_)             | 30           | 35           | 0            |
 | **cooling**                                                             |
 | start                      | 0 %          | 0 %          | 0 %          |
 | max (@ layer)              | 100 % (2)    | 50 % (3)     | 100 % (2)    |
