@@ -12,7 +12,7 @@
 
 1. Install any of the replacements
 1. Home printer's head (eq. `G28`)
-1. Locate the nozzle in the middle of the print bed (eq. `G1 X100 Y100 Z2`)
+1. Locate the nozzle in the middle of the print bed (eq. `G1 X100 Y100 Z10`) and 2mm from bed (eq. `G1 Z2`)
 1. Run cooling fan at maximum speed (eq. `M106 P0 S255`)
 1. Run PID autotuning (eq. `M303 E0 S200 U`)
 1. Store the new settings in EEPROM (`M500`)
@@ -32,7 +32,7 @@
 ## BLTouch calibration
 1. Level the bed manually
 1. Home all axis (`G28`)
-1. Position in the bed center (eq. `G0 X110 Y110 Z5`)
+1. Position in the bed center (eq. `G0 X110 Y110 Z5`) and at bed height (eq. `G1 Z0`)
 1. Reset the probe Z offset (`M851 Z0`)
 1. Probe the Z height (`G30`)
 1. Use the **negated** result as new Z offset value (eq. `M851 Z-1.02`)
